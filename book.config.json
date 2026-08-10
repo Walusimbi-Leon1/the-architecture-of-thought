@@ -1,0 +1,17 @@
+{
+  "title": "The Architecture of Thought",
+  "subtitle": "A Philosophical Inquiry",
+  "genre": "Philosophy",
+  "author": "Walusimbi Leon (SGSS)",
+  "description": "A philosophical inquiry into how we think — clear, accessible essays on knowledge, mind, and living well. Written as an invitation to think clearly about thinking itself.",
+  "style": "Clear, elegant, essayistic prose. Accessible but rigorous. Uses vivid analogies (architecture, blueprints). Avoids jargon.",
+  "characters": "The reader as a thinking companion.",
+  "setting": "None — universal.",
+  "notes": "Continue the chapters in order. Each chapter is a self-contained meditation with a strong central idea, building on the previous one.",
+  "chapterTitle": "Chapter",
+  "mdFiles": ["book.md"],
+  "htmlFiles": [],
+  "indexInject": null,
+  "mdHeadingLevel": 2,
+  "targetWords": 2000
+}
